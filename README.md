@@ -9,7 +9,7 @@
 | 应用 | 是什么 | 安装 |
 | --- | --- | --- |
 | **[ClipStack](https://github.com/wangLinWuYing/ClipStack)** | 剪贴板历史管理：双条目 Diff 对比、截图 OCR 与打码、Touch ID 加密保险箱、顺序粘贴栈、⌘K 命令面板 | `brew install --cask wangLinWuYing/tap/clipstack` |
-| **[墨写 MarkWrite](https://github.com/wangLinWuYing/MarkWrite)** | 为中文长篇写作设计的 Markdown 编辑器：本地文件夹管理分卷章节、跨章搜索、草稿恢复、整书 EPUB 导出 | [从源码构建](https://github.com/wangLinWuYing/MarkWrite#从源码构建) |
+| **[墨写 MarkWrite](https://github.com/wangLinWuYing/MarkWrite)** | 为中文长篇写作设计的 Markdown 编辑器：本地文件夹管理分卷章节、跨章搜索、草稿恢复、整书 EPUB 导出 | `brew install --cask wangLinWuYing/tap/markwrite` |
 | **[CalendarTodo](https://github.com/wangLinWuYing/CalendarTodo)** | 屏幕边缘滑出的日程与待办侧边栏：EventKit 双向同步、中文自然语言录入、番茄钟、桌面小组件 | `brew install --cask wangLinWuYing/tap/calendartodo` |
 | **[ActivityLogger](https://github.com/wangLinWuYing/ActivityLogger)** | 菜单栏活动统计：操作量、专注块、52 周热力图、快捷指令与加密聚合缓存，日志逐行 AES-GCM 本地加密、不联网 | `brew install --cask wangLinWuYing/tap/activitylogger` |
 
